@@ -1,0 +1,30 @@
+# Recreated by the build
+*.exe
+*.pdb
+*.zip
+*.sha256
+src/app.ico
+bin/
+obj/
+dist/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local schedules, backups and credentials
+*.xml
+*.bak
+*.tmp
+*.dat
+*.dat.*
+state.xml*
+*.log
+*.wav
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+Thumbs.db
+Desktop.ini
